@@ -51,6 +51,7 @@ export type Surface = {
   window: string
   body: string
   tree: string
+  trunk: string
   lawn: string
   earth: string
   earthShade: string
@@ -69,13 +70,14 @@ export const surfaces: Record<"light" | "dark", Surface> = {
     window: "#fff7d6",
     body: "#b4b4bb",
     tree: "#8cbf88",
+    trunk: "#6e4b32",
     lawn: "#7dae4e",
     earth: "#8a6246",
     earthShade: "#5c4030",
     wall: "#f4efe4",
     wallShade: "#e2d5c0",
     door: "#6d4630",
-    flower: "#fff8ee",
+    flower: "#e3a008",
   },
   dark: {
     paper: "#161616",
@@ -84,13 +86,14 @@ export const surfaces: Record<"light" | "dark", Surface> = {
     window: "#fde68a",
     body: "#3f3f46",
     tree: "#2f5a3a",
+    trunk: "#d7b48a",
     lawn: "#3e7a3c",
     earth: "#c4a07a",
     earthShade: "#8d6a4a",
     wall: "#6a645b",
     wallShade: "#4a453e",
     door: "#e7c4a2",
-    flower: "#fde68a",
+    flower: "#fbbf24",
   },
 }
 

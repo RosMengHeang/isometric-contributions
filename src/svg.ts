@@ -41,6 +41,7 @@ function schemeCss(scope: string, palette: Palette, surface: Surface) {
     `${scope} .iso-ground-right{fill:${shade(palette[0], 0.55)}}`,
     `${scope} .iso-window{fill:${surface.window}}`,
     `${scope} .iso-tree{fill:${surface.tree}}`,
+    `${scope} .iso-trunk{fill:${surface.trunk}}`,
     `${scope} .iso-lawn{fill:${surface.lawn}}`,
     `${scope} .iso-earth{fill:${surface.earth}}`,
     `${scope} .iso-earth-shade{fill:${surface.earthShade}}`,
